@@ -71,7 +71,8 @@ noFill(); // sense farciment
 
    let x=noise (frameCount*0.005)*100
   let y=noise (frameCount*0.005+10000)*100
-  
+
+   
 
 }
   
